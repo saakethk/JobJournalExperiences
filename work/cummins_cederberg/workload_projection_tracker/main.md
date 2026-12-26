@@ -2,7 +2,7 @@
 type: project
 title: Workload Projection Tracker
 start_date: 2026-06-01
-end_date: 2027-08-15
+end_date: 2026-08-14
 ---
 
 # Workload Projection Tracker

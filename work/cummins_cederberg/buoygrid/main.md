@@ -2,7 +2,7 @@
 type: project
 title: BuoyGrid
 start_date: 2026-05-01
-end_date: 2026-12-31
+end_date: 2026-12-11
 ---
 
 # BuoyGrid
