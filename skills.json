@@ -1,3 +1,31 @@
 {
-    "type": "skills"
+    "type": "skills",
+    "Languages": [
+        "Python",
+        "C++",
+        "Typescript",
+        "Java",
+        "SQL",
+        "R"
+    ],
+    "Frameworks/Libraries": [
+        "Langchain",
+        "Pytorch",
+        "Numpy",
+        "Pandas",
+        "FastAPI",
+        "React"
+    ],
+    "Tools": [
+        "Github",
+        "AWS",
+        "GCP",
+        "Ollama",
+        "Docker",
+        "Linux",
+        "Jupyter Notebooks",
+        "Antigravity",
+        "Grok Build",
+        "VS Code"
+    ]
 }
