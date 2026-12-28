@@ -1,5 +1,5 @@
 ---
-type: project
+type: team
 title: SWE Beginner Team
 start_date: 2026-09-01
 end_date: Present
